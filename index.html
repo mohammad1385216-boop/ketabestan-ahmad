@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#263d32">
+  <meta name="description" content="کتابستان احمد؛ انتخاب‌هایی برای شناخت خود، روان‌شناسی و زندگی">
+  <title>کتابستان احمد | کتاب‌هایی برای عمیق‌تر دیدن</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="صفحه اصلی کتابستان احمد">
+      <span class="brand-mark">ک</span>
+      <span><b>کتابستان احمد</b><small>کتاب‌هایی برای عمیق‌تر دیدن</small></span>
+    </a>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="جست‌وجو">⌕</button>
+      <button class="icon-btn cart-trigger" id="cartOpen" aria-label="سبد خرید">▢<i id="cartCount">0</i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">به جهان کتاب‌ها خوش آمدی</span>
+        <h1>کتاب‌هایی برای<br><em>عمیق‌تر دیدن.</em></h1>
+        <p>انتخاب‌هایی برای شناخت خود، فهم جهان و کشف روایت‌های تازه.</p>
+        <a href="#catalog" class="primary-btn">گشت‌وگذار میان کتاب‌ها <span>←</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div><div class="book-stack">
+          <div class="book book-one"><span>شناخت<br>خویشتن</span></div>
+          <div class="book book-two"><span>روایت<br>زندگی</span></div>
+          <div class="book book-three"><span>ذهن و<br>جهان</span></div>
+        </div>
+        <div class="hero-leaf">✳</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><b>✦</b><span>انتخاب‌های خواندنی</span></div>
+      <div><b>⌂</b><span>ارسال به سراسر کشور</span></div>
+      <div><b>♡</b><span>همراه مسیر کتاب‌خوانی</span></div>
+    </section>
+
+    <section class="section categories-section">
+      <div class="section-heading">
+        <div><span class="eyebrow">راهت را انتخاب کن</span><h2>دسته‌بندی کتاب‌ها</h2></div>
+      </div>
+      <div class="category-list" id="categoryList">
+        <button class="category-chip active" data-category="همه">همه کتاب‌ها</button>
+        <button class="category-chip" data-category="روان‌شناسی">روان‌شناسی</button>
+        <button class="category-chip" data-category="خودشناسی">خودشناسی</button>
+        <button class="category-chip" data-category="رمان">رمان</button>
+        <button class="category-chip" data-category="توسعه فردی">توسعه فردی</button>
+      </div>
+    </section>
+
+    <section class="section catalog-section" id="catalog">
+      <div class="section-heading">
+        <div><span class="eyebrow">منتخب کتابستان</span><h2>کتاب‌های پیشنهادی</h2></div>
+        <span class="result-count" id="resultCount"></span>
+      </div>
+      <div class="search-panel" id="searchPanel">
+        <input id="searchInput" type="search" placeholder="نام کتاب یا نویسنده را جست‌وجو کن..." aria-label="جست‌وجوی کتاب">
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty-state hidden" id="emptyState">کتابی با این مشخصات پیدا نشد.</div>
+    </section>
+
+    <section class="editor-note">
+      <div class="note-symbol">“</div>
+      <div><span class="eyebrow">یادداشت کتابستان</span><h2>هر کتاب، دریچه‌ای تازه</h2><p>اینجا قرار است کتاب‌هایی را پیدا کنی که چیزی به نگاهت اضافه می‌کنند؛ نه فقط چند صفحه به روزهایت.</p></div>
+      <span class="note-flower">✳</span>
+    </section>
+
+    <section class="section about-section">
+      <span class="eyebrow">درباره ما</span>
+      <h2>کتابستان احمد؛<br>همراه انتخاب‌های آگاهانه</h2>
+      <p>کتابستان احمد با تمرکز بر روان‌شناسی، خودشناسی و ادبیات، تلاش می‌کند مسیر پیدا کردن کتاب مناسب را ساده‌تر کند.</p>
+      <a class="text-link" href="https://eitaa.com/Ahmad_book" target="_blank" rel="noopener">ارتباط با کتابستان در ایتا ←</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="brand footer-brand"><span class="brand-mark">ک</span><span><b>کتابستان احمد</b><small>ارسال به سراسر کشور</small></span></div>
+    <p>برای ذهن‌های کنجکاو و نگاه‌های جست‌وجوگر.</p>
+    <small>© تمامی حقوق برای کتابستان احمد محفوظ است.</small>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="ناوبری اصلی">
+    <a class="nav-item active" href="#"><span>⌂</span>خانه</a>
+    <a class="nav-item" href="#catalog"><span>⌕</span>کتاب‌ها</a>
+    <button class="nav-item" id="navCart"><span>▢</span>سبد خرید</button>
+    <a class="nav-item" href="https://eitaa.com/Ahmad_book" target="_blank" rel="noopener"><span>♡</span>ارتباط</a>
+  </nav>
+
+  <div class="overlay hidden" id="overlay"></div>
+  <aside class="drawer hidden" id="cartDrawer" aria-label="سبد خرید">
+    <div class="drawer-head"><div><span class="eyebrow">انتخاب‌های تو</span><h2>سبد خرید</h2></div><button class="close-btn" id="cartClose">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-summary">
+      <div class="summary-row"><span>جمع سفارش</span><b id="cartTotal">۰ تومان</b></div>
+      <p class="muted">هزینه ارسال و مبلغ نهایی پس از بررسی سفارش اعلام می‌شود.</p>
+      <button class="primary-btn full" id="checkoutOpen">ثبت درخواست سفارش</button>
+    </div>
+  </aside>
+
+  <section class="modal hidden" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <button class="close-btn modal-close" id="checkoutClose">×</button>
+    <span class="eyebrow">یک قدم تا ثبت درخواست</span>
+    <h2 id="checkoutTitle">اطلاعات تماس و ارسال</h2>
+    <p class="muted">در این مرحله فقط درخواست سفارش ثبت می‌شود. موجودی، هزینه ارسال و مبلغ نهایی باید توسط کتابستان تأیید شود.</p>
+    <form id="checkoutForm">
+      <label>نام و نام خانوادگی<input name="name" required autocomplete="name" placeholder="نام گیرنده"></label>
+      <label>شماره همراه<input name="phone" required inputmode="tel" pattern="09[0-9]{9}" placeholder="09xxxxxxxxx"></label>
+      <label>استان<select name="province" id="provinceSelect" required><option value="">ابتدا استان را انتخاب کن</option></select></label>
+      <label>شهر<select name="city" id="citySelect" required disabled><option value="">ابتدا استان را انتخاب کن</option></select></label>
+      <label>نشانی دقیق گیرنده<textarea name="address" required rows="3" placeholder="خیابان، کوچه، پلاک، واحد"></textarea></label>
+      <label>کد پستی ۱۰ رقمی<input name="postal_code" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="مثلاً 891xxxxxxxx"></label>
+      <label>شناسه ایتا (اختیاری)<input name="eitaa_username" placeholder="مثلاً @username"></label>
+      <label>توضیحات (اختیاری)<textarea name="note" rows="2" placeholder="توضیحات تکمیلی سفارش"></textarea></label>
+      <button class="primary-btn full" type="submit">ثبت درخواست سفارش</button>
+    </form>
+  </section>
+
+  <section class="modal hidden" id="productModal" role="dialog" aria-modal="true" aria-labelledby="productTitle">
+    <button class="close-btn modal-close" id="productClose">×</button>
+    <div id="productDetails"></div>
+  </section>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
